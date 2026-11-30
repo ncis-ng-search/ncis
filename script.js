@@ -439,6 +439,18 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-11-25",
         expiryDate: "2027-11-25"
+       },
+    "YE476ENU": {
+        name: "NWORIE EMMANUEL OBINNA",
+        plate: "YE476ENU",
+        policyNo: "CV260322146",
+        make: "Hyundai",
+        model: "Bus",
+        chassis: "KMJED3737FPSU221452",
+        type: "Commercial",
+        issueDate: "2026-11-30",
+        expiryDate: "2027-11-30"
+
 
 
 
