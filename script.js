@@ -494,6 +494,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-01",
         expiryDate: "2027-12-01"
+      },
+    "KUJ846BT": {
+        name: "OKEZIE EMEKA PHILIP",
+        plate: "KUJ846BT",
+        policyNo: "CV260322146",
+        make: "Lexus",
+        model: "RX330",
+        chassis: "2T2GA31U04C011988",
+        type: "Private",
+        issueDate: "2026-12-01",
+        expiryDate: "2027-12-01"
 
 
 
