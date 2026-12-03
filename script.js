@@ -450,8 +450,17 @@ const policyDatabase = {
         type: "Commercial",
         issueDate: "2026-11-30",
         expiryDate: "2027-11-30"
-
-
+      },
+    "KED907AA": {
+        name: "OGUBUIKE INNOCENT",
+        plate: "KED907AA",
+        policyNo: "CV260322146",
+        make: "Daihatsu",
+        model: "Hijet",
+        chassis: "S321M0001875",
+        type: "Private",
+        issueDate: "2026-12-02",
+        expiryDate: "2027-12-02"
 
 
 
