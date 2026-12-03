@@ -483,6 +483,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-02",
         expiryDate: "2027-12-02"
+      },
+    "AWK524TH": {
+        name: "ANEKE AKACHUKWU ELIJAH",
+        plate: "AWK524TH",
+        policyNo: "CV260322146",
+        make: "Toyota",
+        model: "Camry",
+        chassis: "4T1BE32K16U129100",
+        type: "Private",
+        issueDate: "2026-12-01",
+        expiryDate: "2027-12-01"
 
 
 
