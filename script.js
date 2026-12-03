@@ -461,6 +461,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-02",
         expiryDate: "2027-12-02"
+        },
+    "FKJ596HF": {
+        name: "OBASI CHISOM ONYINYE",
+        plate: "FKJ596HF",
+        policyNo: "CV260322146",
+        make: "Toyota",
+        model: "Corolla",
+        chassis: "2T1BR30E48C861372",
+        type: "Private",
+        issueDate: "2026-12-02",
+        expiryDate: "2027-12-02"
 
 
 
