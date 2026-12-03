@@ -472,7 +472,7 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-02",
         expiryDate: "2027-12-02"
-        },
+      },
     "KTU770FX": {
         name: "UCHE ANTHONY IFUNANYA",
         plate: "KTU770FX",
