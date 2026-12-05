@@ -505,6 +505,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-01",
         expiryDate: "2027-12-01"
+      },
+    "BWR856PZ": {
+        name: "OBINNA CYRIL EZIKE",
+        plate: "BWR856PZ",
+        policyNo: "CV260322146",
+        make: "Toyota",
+        model: "Sienna",
+        chassis: "4T3ZF13COYU242117",
+        type: "Private",
+        issueDate: "2026-12-04",
+        expiryDate: "2027-12-04"
 
 
 
