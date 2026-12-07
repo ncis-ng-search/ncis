@@ -516,6 +516,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-04",
         expiryDate: "2027-12-04"
+      },
+    "ENU903YJ": {
+        name: "OGBOZOR HYGINUS IFEANYI",
+        plate: "ENU903YJ",
+        policyNo: "CV260365122",
+        make: "Daihatsu",
+        model: "Hijet",
+        chassis: "S200P0096168",
+        type: "Commercial",
+        issueDate: "2026-12-07",
+        expiryDate: "2027-12-07"
 
 
 
