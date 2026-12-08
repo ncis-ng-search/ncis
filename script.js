@@ -527,6 +527,17 @@ const policyDatabase = {
         type: "Commercial",
         issueDate: "2026-12-07",
         expiryDate: "2027-12-07"
+        },
+    "ASB655XB": {
+        name: "AGU CHIMEZIE WISDOM",
+        plate: "ASB655XB",
+        policyNo: "CV260365122",
+        make: "Daihatsu",
+        model: "Hijet",
+        chassis: "S321V0136780",
+        type: "Commercial",
+        issueDate: "2026-12-08",
+        expiryDate: "2027-12-08"
 
 
 
