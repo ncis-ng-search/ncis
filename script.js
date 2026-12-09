@@ -538,6 +538,17 @@ const policyDatabase = {
         type: "Commercial",
         issueDate: "2026-12-08",
         expiryDate: "2027-12-08"
+      },
+    "NKK782XA": {
+        name: "MR SUNDAY CHUKWUDI OBIORA",
+        plate: "NKK782XA",
+        policyNo: "CV260365122",
+        make: "Nissan",
+        model: "Caravan",
+        chassis: "26034048",
+        type: "Commercial",
+        issueDate: "2026-12-08",
+        expiryDate: "2027-12-08"
 
 
 
