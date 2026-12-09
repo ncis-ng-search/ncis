@@ -543,9 +543,20 @@ const policyDatabase = {
         name: "MR SUNDAY CHUKWUDI OBIORA",
         plate: "NKK782XA",
         policyNo: "CV260365122",
+        make: "Mitsubishi",
+        model: "L300",
+        chassis: "26034048",
+        type: "Commercial",
+        issueDate: "2026-12-08",
+        expiryDate: "2027-12-08"
+      },
+    "ENU498YT": {
+        name: "MR IKECHUKWU MABU",
+        plate: "ENU498YT",
+        policyNo: "CV260365122",
         make: "Nissan",
         model: "Caravan",
-        chassis: "26034048",
+        chassis: "VPE25034978",
         type: "Commercial",
         issueDate: "2026-12-08",
         expiryDate: "2027-12-08"
