@@ -560,6 +560,17 @@ const policyDatabase = {
         type: "Commercial",
         issueDate: "2026-12-08",
         expiryDate: "2027-12-08"
+      },
+    "KWL873BF": {
+        name: "MR CHIDOZIE OKAFOR",
+        plate: "KWL873BF",
+        policyNo: "CV260365122",
+        make: "Lexus",
+        model: "RS 330",
+        chassis: "JTHBA30G945032019",
+        type: "Private",
+        issueDate: "2026-12-08",
+        expiryDate: "2027-12-08"
 
 
 
