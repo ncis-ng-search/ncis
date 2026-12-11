@@ -571,6 +571,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-08",
         expiryDate: "2027-12-08"
+      },
+    "AWK518ZJ": {
+        name: "HENRY CHINEDU IJEOMA",
+        plate: "AWK518ZJ",
+        policyNo: "CV260365122",
+        make: "Mitsubbishi",
+        model: "L300",
+        chassis: "JMBLZP03VPA500359",
+        type: "Commercial",
+        issueDate: "2026-12-11",
+        expiryDate: "2027-12-11"
 
 
 
