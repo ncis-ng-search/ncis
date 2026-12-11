@@ -582,6 +582,17 @@ const policyDatabase = {
         type: "Commercial",
         issueDate: "2026-12-11",
         expiryDate: "2027-12-11"
+      },
+    "ENU264XZ": {
+        name: "CATHERINE UKAMAKA ONYEKWUM",
+        plate: "ENU264XZ",
+        policyNo: "CV260365122",
+        make: "Daihatsu",
+        model: "Hijet",
+        chassis: "S210P0130361",
+        type: "Commercial",
+        issueDate: "2026-12-11",
+        expiryDate: "2027-12-11"
 
 
 
