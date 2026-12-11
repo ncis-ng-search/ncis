@@ -593,6 +593,17 @@ const policyDatabase = {
         type: "Commercial",
         issueDate: "2026-12-11",
         expiryDate: "2027-12-11"
+      },
+    "JJT124XC": {
+        name: "LAWRENCE UCHENNA PRINCEWILL",
+        plate: "JJT124XC",
+        policyNo: "CV260364131",
+        make: "Daihatsu",
+        model: "Hijet",
+        chassis: "S210P0016887",
+        type: "Commercial",
+        issueDate: "2026-12-11",
+        expiryDate: "2027-12-11"
 
 
 
