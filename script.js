@@ -604,6 +604,28 @@ const policyDatabase = {
         type: "Commercial",
         issueDate: "2026-12-11",
         expiryDate: "2027-12-11"
+      },
+    "GDD597XB": {
+        name: "IKWUEGBU SUNDAY CHINECHEREM",
+        plate: "GDD597XB",
+        policyNo: "CV260364131",
+        make: "Daihatsu",
+        model: "Hijet",
+        chassis: "S330V0037225",
+        type: "Commercial",
+        issueDate: "2026-12-11",
+        expiryDate: "2027-12-11"
+      },
+    "LSD308HV": {
+        name: "IKWUEGBU SUNDAY CHINECHEREM",
+        plate: "LSD308HV",
+        policyNo: "CV260364131",
+        make: "Daihatsu",
+        model: "Hijet",
+        chassis: "4T1BE46KX9U396000",
+        type: "Private",
+        issueDate: "2026-12-11",
+        expiryDate: "2027-12-11"
 
 
 
