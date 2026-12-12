@@ -626,6 +626,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-11",
         expiryDate: "2027-12-11"
+      },
+    "FGG426XE": {
+        name: "UGWUOZOR SAMSON AMOBI",
+        plate: "FGG426XE",
+        policyNo: "CV260364131",
+        make: "Toyota",
+        model: "Dyna",
+        chassis: "UT938010910",
+        type: "Commercial",
+        issueDate: "2026-12-11",
+        expiryDate: "2027-12-11"
 
 
 
