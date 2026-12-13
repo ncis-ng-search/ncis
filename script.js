@@ -648,6 +648,17 @@ const policyDatabase = {
         type: "Commercial",
         issueDate: "2026-12-11",
         expiryDate: "2027-12-11"
+      },
+    "ENU102AZ": {
+        name: "EZIEKE K UGOCHUKWU",
+        plate: "ENU102AZ",
+        policyNo: "CV260364131",
+        make: "Toyota",
+        model: "Corolla",
+        chassis: "ZE15117326",
+        type: "Private",
+        issueDate: "2026-12-11",
+        expiryDate: "2027-12-11"
 
 
 
