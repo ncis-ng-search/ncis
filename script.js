@@ -659,6 +659,18 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-11",
         expiryDate: "2027-12-11"
+      },
+    "UWN742AU": {
+        name: "OKAFOR EJIKEME LINUS CHIDOZIE",
+        plate: "UWN742AU",
+        policyNo: "CV260312412",
+        make: "Honda",
+        model: "CR-V",
+        chassis: "JHLRD2842WC000199",
+        type: "Private",
+        issueDate: "2026-12-11",
+        expiryDate: "2027-12-11"
+
 
 
 
