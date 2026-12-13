@@ -652,7 +652,7 @@ const policyDatabase = {
     "ENU102AZ": {
         name: "EZIEKE K UGOCHUKWU",
         plate: "ENU102AZ",
-        policyNo: "CV260364131",
+        policyNo: "CV260362146",
         make: "Toyota",
         model: "Corolla",
         chassis: "ZE15117326",
