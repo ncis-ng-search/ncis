@@ -637,6 +637,17 @@ const policyDatabase = {
         type: "Commercial",
         issueDate: "2026-12-11",
         expiryDate: "2027-12-11"
+      },
+    "FGG511ZV": {
+        name: "ORJI ONYEKA SUNNY",
+        plate: "FGG511ZV",
+        policyNo: "CV260364131",
+        make: "Toyota",
+        model: "Dyna",
+        chassis: "MKB55A8502235",
+        type: "Commercial",
+        issueDate: "2026-12-11",
+        expiryDate: "2027-12-11"
 
 
 
