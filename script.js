@@ -681,7 +681,17 @@ const policyDatabase = {
         type: "Commercial",
         issueDate: "2026-12-11",
         expiryDate: "2027-12-11"
-
+        },
+    "KED901AA": {
+        name: "F & P CONCEPT ENTERPRISES",
+        plate: "KED901AA",
+        policyNo: "CV260322146",
+        make: "Toyota",
+        model: "Corolla",
+        chassis: "1NXBR32E66Z622012",
+        type: "Private",
+        issueDate: "2026-12-11",
+        expiryDate: "2027-12-11"
 
 
 
