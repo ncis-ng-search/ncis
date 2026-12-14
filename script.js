@@ -670,6 +670,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-11",
         expiryDate: "2027-12-11"
+      },
+    "ACA984ZW": {
+        name: "MR EJIKE OKWUDILI LEONARD",
+        plate: "UWN742AU",
+        policyNo: "CV260312412",
+        make: "Daihatsu",
+        model: "Hijet",
+        chassis: "S330V0044982",
+        type: "Commercial",
+        issueDate: "2026-12-11",
+        expiryDate: "2027-12-11"
 
 
 
