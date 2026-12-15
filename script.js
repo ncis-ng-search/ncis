@@ -681,7 +681,7 @@ const policyDatabase = {
         type: "Commercial",
         issueDate: "2026-12-11",
         expiryDate: "2027-12-11"
-        },
+      },
     "KED901AA": {
         name: "F & P CONCEPT ENTERPRISES",
         plate: "KED901AA",
@@ -692,6 +692,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-11",
         expiryDate: "2027-12-11"
+      },
+    "TTK716XA": {
+        name: "ISAAC WONOR",
+        plate: "TTK716XA",
+        policyNo: "CV260364131",
+        make: "Nissan",
+        model: "Caravan",
+        chassis: "VPE25111485",
+        type: "Commercial",
+        issueDate: "2026-12-14",
+        expiryDate: "2027-12-14"
 
 
 
