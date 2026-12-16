@@ -703,6 +703,17 @@ const policyDatabase = {
         type: "Commercial",
         issueDate: "2026-12-14",
         expiryDate: "2027-12-14"
+      },
+    "TTK314XA": {
+        name: "ISAAC WONOR",
+        plate: "TTK314XA",
+        policyNo: "CV260246123",
+        make: "Nissan",
+        model: "Caravan",
+        chassis: "VPE25078652",
+        type: "Commercial",
+        issueDate: "2026-12-14",
+        expiryDate: "2027-12-14"
 
 
 
