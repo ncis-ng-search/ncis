@@ -374,16 +374,16 @@ const policyDatabase = {
         issueDate: "2026-11-14",
         expiryDate: "2027-11-14"
      },
-    "TTK443XA": {
+    "GUA311XA": {
         name: "ISAAC WONOR",
-        plate: "TTK443XA",
+        plate: "GUA311XA",
         policyNo: "CV260365122",
         make: "Nissan",
         model: "Caravan",
         chassis: "VPE25114807",
         type: "Commercial",
-        issueDate: "2026-11-14",
-        expiryDate: "2027-11-14"
+        issueDate: "2026-12-14",
+        expiryDate: "2027-12-14"
      },
     "JRV219EA": {
         name: "MR ERIC ANYAJI",
