@@ -714,6 +714,17 @@ const policyDatabase = {
         type: "Commercial",
         issueDate: "2026-12-14",
         expiryDate: "2027-12-14"
+      },
+    "GWK626ZA": {
+        name: "MR JEREMIAH NWABUEZE OKONKWO",
+        plate: "GWK626ZA",
+        policyNo: "CV260246123",
+        make: "Mitsubishi",
+        model: "L300",
+        chassis: "JMBLZP03VMA500466",
+        type: "Commercial",
+        issueDate: "2026-12-17",
+        expiryDate: "2027-12-17"
 
 
 
