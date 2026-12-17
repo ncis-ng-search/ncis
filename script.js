@@ -715,13 +715,13 @@ const policyDatabase = {
         issueDate: "2026-12-14",
         expiryDate: "2027-12-14"
       },
-    "GWK626ZA": {
-        name: "MR JEREMIAH NWABUEZE OKONKWO",
-        plate: "GWK626ZA",
+    "AGU726ZW": {
+        name: "IFEANYI CLEMENT OBINKA",
+        plate: "AGU726ZW",
         policyNo: "CV260246123",
-        make: "Mitsubishi",
-        model: "L300",
-        chassis: "JMBLZP03VMA500466",
+        make: "Nissan",
+        model: "Caravan",
+        chassis: "VPE25003145",
         type: "Commercial",
         issueDate: "2026-12-17",
         expiryDate: "2027-12-17"
