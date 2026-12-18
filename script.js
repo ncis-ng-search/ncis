@@ -725,6 +725,17 @@ const policyDatabase = {
         type: "Commercial",
         issueDate: "2026-12-17",
         expiryDate: "2027-12-17"
+      },
+    "KTU506AC": {
+        name: "MR NONSO KELVIN OTUBELU",
+        plate: "KTU506AC",
+        policyNo: "CV260312412",
+        make: "Toyota",
+        model: "Camry",
+        chassis: "4T1BG22K61U045674",
+        type: "Private",
+        issueDate: "2026-12-17",
+        expiryDate: "2027-12-17"
 
 
 
