@@ -736,6 +736,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-17",
         expiryDate: "2027-12-17"
+      },
+    "AT940NSH": {
+        name: "SUPOL SATURDAY E. ESENE",
+        plate: "AT940NSH",
+        policyNo: "CV260312412",
+        make: "Mercedez-Benz",
+        model: "230",
+        chassis: "WDB1240231A646392",
+        type: "Private",
+        issueDate: "2026-12-17",
+        expiryDate: "2027-12-17"
 
 
 
