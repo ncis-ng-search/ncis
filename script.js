@@ -746,8 +746,18 @@ const policyDatabase = {
         chassis: "WDB1240231A646392",
         type: "Private",
         issueDate: "2026-12-17",
+        expiryDate: "2027-12-17" 
+      },
+    "AAH796RM": {
+        name: "MR NNADOZIE DAMIAN",
+        plate: "AAH796RM",
+        policyNo: "CV260312412",
+        make: "Toyota",
+        model: "Sienna",
+        chassis: "4T3ZF13C0WU028435",
+        type: "Private",
+        issueDate: "2026-12-17",
         expiryDate: "2027-12-17"
-
 
 
         
