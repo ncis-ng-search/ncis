@@ -758,6 +758,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-17",
         expiryDate: "2027-12-17"
+      },
+    "UMG766AG": {
+        name: "IRUKA IBE",
+        plate: "UMG766AG",
+        policyNo: "CV260312412",
+        make: "Honda",
+        model: "CR-V",
+        chassis: "JHLRD1856WC812950",
+        type: "Private",
+        issueDate: "2026-12-21",
+        expiryDate: "2027-12-21"
 
 
         
