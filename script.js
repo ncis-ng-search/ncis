@@ -769,6 +769,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-21",
         expiryDate: "2027-12-21"
+      },
+    "GDD38MU": {
+        name: "OKWARAEKE CHINWEOKWU",
+        plate: "GDD38MU",
+        policyNo: "CV260312412",
+        make: "Lexus",
+        model: "RX 300",
+        chassis: "JT6HF10U1Y0162815",
+        type: "Private",
+        issueDate: "2026-12-21",
+        expiryDate: "2027-12-21"
 
 
         
