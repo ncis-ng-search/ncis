@@ -857,6 +857,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-23",
         expiryDate: "2027-12-23"
+      },
+    "NKK164AA": {
+        name: "AMUH ONYEMAOBI S.",
+        plate: "NKK164AA",
+        policyNo: "CV260312412",
+        make: "Toyota",
+        model: "Camry",
+        chassis: "4T1BG22K1YU684233",
+        type: "Private",
+        issueDate: "2026-12-23",
+        expiryDate: "2027-12-23"
 
 
         
