@@ -791,6 +791,61 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-23",
         expiryDate: "2027-12-23"
+      },
+    "KED432AE": {
+        name: "JOSEPH MBAMAONYEUKWU",
+        plate: "KED432AE",
+        policyNo: "CV260312412",
+        make: "Mitsubishi",
+        model: "L300",
+        chassis: "JMBJZP15VSA001748",
+        type: "Commercial",
+        issueDate: "2026-12-23",
+        expiryDate: "2027-12-23"
+      },
+    "UWN245AE": {
+        name: "ONYENATURUCHI ALEX ONUIGBO",
+        plate: "UWN245AE",
+        policyNo: "CV260312412",
+        make: "Honda",
+        model: "CR-V",
+        chassis: "JHLRD1840WC237182",
+        type: "Private",
+        issueDate: "2026-12-23",
+        expiryDate: "2027-12-23"
+      },
+    "FGG197YG": {
+        name: "EGBUZOBI GODWIN CHUKWUKA",
+        plate: "FGG197YG",
+        policyNo: "CV260312412",
+        make: "Toyota",
+        model: "Hiace",
+        chassis: "RZB001240072",
+        type: "Commercial",
+        issueDate: "2026-12-23",
+        expiryDate: "2027-12-23"
+      },
+    "FST581JS": {
+        name: "EZEANYANWU NDUKA HENRY",
+        plate: "FST581JS",
+        policyNo: "CV260312412",
+        make: "Toyota",
+        model: "Rav4",
+        chassis: "JTMBD33V466024268",
+        type: "Private",
+        issueDate: "2026-12-23",
+        expiryDate: "2027-12-23"
+      },
+    "BEN100NC": {
+        name: "SAMUEL EHIKHEBOLO",
+        plate: "BEN100NC",
+        policyNo: "CV260312412",
+        make: "Toyota",
+        model: "Sienna",
+        chassis: "4T3ZF19C11U327240",
+        type: "Private",
+        issueDate: "2026-12-23",
+        expiryDate: "2027-12-23"
 
 
         
