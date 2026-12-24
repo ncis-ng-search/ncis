@@ -846,6 +846,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-23",
         expiryDate: "2027-12-23"
+      },
+    "AAH913AE": {
+        name: "NNAMDI OKORO",
+        plate: "AAH913AE",
+        policyNo: "CV260312412",
+        make: "Toyota",
+        model: "Camry",
+        chassis: "4T1BE46K37U079012",
+        type: "Private",
+        issueDate: "2026-12-23",
+        expiryDate: "2027-12-23"
 
 
         
