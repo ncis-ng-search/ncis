@@ -780,6 +780,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-21",
         expiryDate: "2027-12-21"
+      },
+    "UKP562MP": {
+        name: "MR PAUL UMEH",
+        plate: "UKP562MP",
+        policyNo: "CV260312412",
+        make: "Toyota",
+        model: "Sienna",
+        chassis: "4T3ZF13CX1U372993",
+        type: "Private",
+        issueDate: "2026-12-23",
+        expiryDate: "2027-12-23"
 
 
         
