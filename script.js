@@ -868,6 +868,17 @@ const policyDatabase = {
         type: "Private",
         issueDate: "2026-12-23",
         expiryDate: "2027-12-23"
+      },
+    "HKW223AE": {
+        name: "IKECHUKWU OKEKE",
+        plate: "HKW223AE",
+        policyNo: "CV260364131",
+        make: "Daihatsu",
+        model: "Hijet",
+        chassis: "S320V0063132",
+        type: "Commercial",
+        issueDate: "2026-12-24",
+        expiryDate: "2027-12-24"
 
 
         
