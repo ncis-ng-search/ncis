@@ -876,7 +876,7 @@ const policyDatabase = {
         make: "Daihatsu",
         model: "Hijet",
         chassis: "S320V0063132",
-        type: "Commercial",
+        type: "Private",
         issueDate: "2026-12-24",
         expiryDate: "2027-12-24"
 
