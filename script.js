@@ -869,16 +869,16 @@ const policyDatabase = {
         issueDate: "2026-12-23",
         expiryDate: "2027-12-23"
       },
-    "HKW223AE": {
-        name: "IKECHUKWU OKEKE",
-        plate: "HKW223AE",
-        policyNo: "CV260364131",
-        make: "Daihatsu",
-        model: "Hijet",
-        chassis: "S320V0063132",
+    "KED817AA": {
+        name: "AGU MALACHY OKWY",
+        plate: "KED817AA",
+        policyNo: "CV260312412",
+        make: "Toyota",
+        model: "Corolla",
+        chassis: "2T1BR32E33G160120",
         type: "Private",
-        issueDate: "2026-12-24",
-        expiryDate: "2027-12-24"
+        issueDate: "2026-12-28",
+        expiryDate: "2027-12-28"
 
 
         
